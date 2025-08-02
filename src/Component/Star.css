@@ -1,0 +1,19 @@
+.starContainer {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.active {
+  color: goldenrod;
+  cursor: pointer;
+  width: 30px;
+  height: 30px;
+}
+
+.inactive {
+  color: #000000;
+  cursor: pointer;
+  width: 30px;
+  height: 30px;
+}
